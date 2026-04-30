@@ -135,6 +135,7 @@ if __name__ == '__main__':
     manager.create_tables()
     manager.default_insert()
     manager.insert_project([(123,"test project","https//example.com",1)])
+    
 
 
 
