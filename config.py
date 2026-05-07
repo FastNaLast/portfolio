@@ -1,2 +1,2 @@
-TOKEN=''
+TOKEN='8647549988:AAFsq0UGb4wmvgUp3uWID_y9UlSrAhttY64'
 DATABASE='portfolio.db'
